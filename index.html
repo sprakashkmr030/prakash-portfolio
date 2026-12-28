@@ -44,7 +44,7 @@
     .hero p { max-width: 610px; margin: 18px 0 0; color: #343342; font-size: clamp(1rem, 2vw, 1.14rem); }
     .hero-bottom { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
     .hero-note { color: #3f3c4a; font-size: .85rem; }
-    .avatar { width: 76px; height: 76px; flex: 0 0 76px; border-radius: 50%; border: 4px solid rgba(255,255,255,.88); background: linear-gradient(135deg,#fff1e9,#a9aaf0); display: grid; place-items: center; color: #37344e; font-size: 1.35rem; font-weight: 750; box-shadow: 0 5px 18px rgba(30,30,50,.13); }
+    .avatar { width: 408px; height: 382px; flex: 0 0 382px; border-radius: 50%; border: 4px solid rgba(255,255,255,.88); background: linear-gradient(135deg,#fff1e9,#a9aaf0); display: grid; place-items: center; color: #37344e; font-size: 1.35rem; font-weight: 750; box-shadow: 0 5px 18px rgba(30,30,50,.13); }
     .section { padding: 68px 0 0; }
     .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 18px; margin-bottom: 22px; }
     .eyebrow { display: block; color: var(--muted); font-size: .74rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 6px; }
@@ -120,7 +120,9 @@
         <a href="#responsibilities">Responsibilities</a>
         <a href="#achievements">Achievements</a>
         <a href="#skills">Skills</a>
-        <a href="#internships">Internships</a>
+        <a href="#internships">Internships</a><div class="hero-image">
+    <img src="profile.jpg" alt="Prakash Kumar">
+</div>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -135,7 +137,7 @@
             <h1>Engineering intelligent systems for better decisions.</h1>
             <p>M.Tech in Industrial Engineering &amp; Operations Research at IIT Bombay. Exploring AI, intelligent automation and data-driven industrial systems.</p>
           </div>
-          <div class="avatar" aria-label="Prakash Kumar initials">PK</div>
+        <div class="avatar" id="avatar"><img src="images/profilepk.png" alt="Prakash Kumar" onload="document.getElementById('avatar').classList.add('has-photo')" onerror="this.remove()"><span>PK</span></div>
         </div>
       </div>
     </section>
@@ -207,8 +209,8 @@
       <p class="experience-intro">These experiences provided practical exposure to hydroponic technology, farm mechanization, agricultural machinery and dairy processing.</p>
       <div class="experience-list">
         <article class="panel experience-card">
-          <img class="experience-image" src="images/Aironia In-Doorz Pvt. Ltd..jpeg" alt="Hydroponic structures at Aironia In-Doorz" loading="lazy">
-          <div><h3>Aironia In-Doorz Pvt. Ltd.</h3><span class="experience-date">October 2025 – April 2026</span><ul>
+          <img class="experience-image" src="images/Aironia.jpeg" alt="Hydroponic structures at Aironia In-Doorz" loading="lazy">
+          <div><h3>Aironia In-Doorz Pvt. Ltd.</h3><span class="experience-date">October 2025 – April 2026(6 months)</span><ul>
             <li>Gained hands-on experience in hydroponic technology and operational management, contributing to the development and management of 200+ hydroponic structures.</li>
             <li>Worked on the design, installation, operation and optimization of Aero Towers, NFT channels and Dutch Bucket systems.</li>
             <li>Contributed to resource optimization, process improvement and technology development.</li>
@@ -217,7 +219,7 @@
         </article>
         <article class="panel experience-card">
           <img class="experience-image" src="images/jhonedeere.jpeg" alt="John Deere agricultural machinery" loading="lazy">
-          <div><h3>John Deere Internship</h3><ul>
+          <div><h3>John Deere Internship</h3><span class="experience-date">August 2023 – September 2023 (4 weeks)</span><ul>
             <li>Gained hands-on experience in tractor repair and servicing.</li>
             <li>Learned about customer relationship management and product knowledge.</li>
             <li>Participated in farmer interaction and engagement.</li>
@@ -226,7 +228,7 @@
         </article>
         <article class="panel experience-card">
           <img class="experience-image" src="images/hydroponic.jpeg" alt="Hydroponic cultivation system" loading="lazy">
-          <div><h3>Hydroponics: An Era of Modern Agriculture</h3><ul>
+          <div><h3>Hydroponics: An Era of Modern Agriculture</h3><span class="experience-date">November 2023 (4 days)</span><ul>
             <li>Explored soilless cultivation techniques and systems, including Nutrient Film Technique (NFT) and Deep Water Culture (DWC).</li>
             <li>Developed skills in nutrient-solution preparation and water-quality management.</li>
             <li>Understood controlled-environment agriculture and approaches to improve crop productivity and resource efficiency.</li>
@@ -234,7 +236,7 @@
         </article>
         <article class="panel experience-card">
           <img class="experience-image" src="images/NRFMTTI.jpg" alt="Farm machinery and agricultural implements" loading="lazy">
-          <div><h3>Northern Region Farm Machinery Training &amp; Testing Institute</h3><ul>
+          <div><h3>Northern Region Farm Machinery Training &amp; Testing Institute</h3><span class="experience-date">August 2024 (4 weeks)</span><ul>
             <li>Learned about advanced agricultural implements and machinery, including repair and maintenance techniques.</li>
             <li>Explored solar-powered irrigation systems and precision-farming technologies.</li>
             <li>Studied plant-protection equipment and its effective use.</li>
@@ -243,7 +245,7 @@
         </article>
         <article class="panel experience-card">
           <img class="experience-image" src="images/vijaya.jpeg" alt="Dairy products and processing" loading="lazy">
-          <div><h3>Sri Vijaya Visakha Milk Producers Company Ltd.</h3><ul>
+          <div><h3>Sri Vijaya Visakha Milk Producers Company Ltd.</h3><span class="experience-date">September 2024 – december 2024 (10 weeks)</span><ul>
             <li>Observed the manufacturing of dairy products, including butter, ghee, sweets and milkshakes.</li>
             <li>Performed quality testing of milk and dairy products.</li>
             <li>Learned about processing techniques, hygiene protocols and quality-control measures.</li>
